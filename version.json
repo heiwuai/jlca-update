@@ -1,0 +1,13 @@
+{
+  "package": "com.geely.jlca",
+  "versionCode": 4,
+  "versionName": "1.0.4",
+  "url": "https://aka.doubaocdn.com/s/fp9y69AJbL",
+  "size": 23477707,
+  "force": false,
+  "notes": [
+    "补上 1.0.2 / 1.0.3 的版本更新日志",
+    "控车页车牌胶囊恢复主题色底 + 白/黑字",
+    "小部件车名恢复白色，「已驻车」去掉多余的「·」"
+  ]
+}
