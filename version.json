@@ -2,13 +2,13 @@
   "package": "com.geely.jlca",
   "versionCode": 9,
   "versionName": "1.0.9",
-  "url": "https://aka.doubaocdn.com/s/hVxwUX5uZr",
-  "size": 23495111,
+  "url": "https://aka.doubaocdn.com/s/aGmhTKMCcb",
+  "size": 23606303,
   "force": false,
   "notes": [
-    "修复「检查更新」误报已是最新：多个清单入口逐个比对，取版本号最高的那个",
-    "jsDelivr 改用不带分支的路径，避开 @main 缓存卡死",
-    "修复点更新可能装到上次残留的旧包",
-    "下载完成与轮询只触发一次安装；版本日志自动补齐当前版本"
+    "修复「检查更新」误报已是最新：多入口逐个比对，取版本号最高的",
+    "清单主入口改走 GitHub 加速代理 gh-proxy，避开 jsDelivr 缓存卡旧版",
+    "修复点更新可能装到上次残留的旧包；下载与轮询只触发一次安装",
+    "版本日志自动补齐当前版本，不再与版本号不同步"
   ]
 }
