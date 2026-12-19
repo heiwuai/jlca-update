@@ -1,14 +1,12 @@
 {
   "package": "com.geely.jlca",
-  "versionCode": 9,
-  "versionName": "1.0.9",
-  "url": "https://aka.doubaocdn.com/s/aGmhTKMCcb",
-  "size": 23606303,
+  "versionCode": 10,
+  "versionName": "1.0.10",
+  "url": "https://aka.doubaocdn.com/s/zNdyVT39Ur",
+  "size": 23498200,
   "force": false,
   "notes": [
-    "修复「检查更新」误报已是最新：多入口逐个比对，取版本号最高的",
-    "清单主入口改走 GitHub 加速代理 gh-proxy，避开 jsDelivr 缓存卡旧版",
-    "修复点更新可能装到上次残留的旧包；下载与轮询只触发一次安装",
-    "版本日志自动补齐当前版本，不再与版本号不同步"
+    "控车页车名 / 车牌点一下就能自己改：弹窗只有「恢复」和「保存」",
+    "修复底部导航点击时闪一下变色：按下不再瞬间跳位、不再擑大"
   ]
 }
