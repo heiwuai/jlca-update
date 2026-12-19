@@ -1,13 +1,12 @@
 {
   "package": "com.geely.jlca",
-  "versionCode": 13,
-  "versionName": "1.0.13",
-  "url": "https://aka.doubaocdn.com/s/saMwIRuisF",
+  "versionCode": 14,
+  "versionName": "1.0.14",
+  "url": "https://car.nisi.cc.cd/apk?v=14",
   "size": 23498176,
   "force": false,
   "notes": [
-    "更新包改交系统安装器：下载完自动弹出安装器，点「安装」，装完自动打开 APP",
-    "修复「提示正在安装但一直不装」",
-    "检查更新并发等待上限降到 3 秒"
+    "检查更新主源改成自建服务 car.nisi.cc.cd，清单即时生效",
+    "下载完弹系统安装器，装完自动打开 APP"
   ]
 }
