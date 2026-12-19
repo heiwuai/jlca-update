@@ -1,12 +1,13 @@
 {
   "package": "com.geely.jlca",
-  "versionCode": 5,
-  "versionName": "1.0.5",
-  "url": "https://aka.doubaocdn.com/s/kWdz9AL8vY",
-  "size": 23477707,
+  "versionCode": 6,
+  "versionName": "1.0.6",
+  "url": "https://aka.doubaocdn.com/s/EPBij6EKr9",
+  "size": 23478727,
   "force": false,
   "notes": [
-    "更新地址内置：以后发版不用你再换 version.json",
-    "内置多个清单源（jsDelivr / GitHub raw / 老 CDN）自动回退"
+    "车辆定位页顶部胶囊与悬浮圆钮跟随深色模式（不再白底）",
+    "行车日志累计里程卡适配深色，数字与说明换主题文字色",
+    "桌面小部件标题恢复「车名 · 已驻车」：车名白色、已驻车主题色"
   ]
 }
