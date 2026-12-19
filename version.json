@@ -1,12 +1,13 @@
 {
   "package": "com.geely.jlca",
-  "versionCode": 10,
-  "versionName": "1.0.10",
-  "url": "https://aka.doubaocdn.com/s/zNdyVT39Ur",
-  "size": 23498200,
+  "versionCode": 11,
+  "versionName": "1.0.11",
+  "url": "https://aka.doubaocdn.com/s/diVEpzccuN",
+  "size": 23498108,
   "force": false,
   "notes": [
-    "控车页车名 / 车牌点一下就能自己改：弹窗只有「恢复」和「保存」",
-    "修复底部导航点击时闪一下变色：按下不再瞬间跳位、不再擑大"
+    "检查更新改为多入口并行，从十几秒降到约 1 秒",
+    "下载改为应用内直下：卡里实时进度，下完自动安装、装完自动打开",
+    "更新弹窗跟随深浅色主题，深色模式不再是白卡"
   ]
 }
