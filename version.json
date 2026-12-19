@@ -1,13 +1,13 @@
 {
   "package": "com.geely.jlca",
-  "versionCode": 12,
-  "versionName": "1.0.12",
-  "url": "https://aka.doubaocdn.com/s/xNeqEQpJx7",
-  "size": 23669394,
+  "versionCode": 13,
+  "versionName": "1.0.13",
+  "url": "https://aka.doubaocdn.com/s/saMwIRuisF",
+  "size": 23498176,
   "force": false,
   "notes": [
-    "修复车牌「恢复」把车牌清空：现在恢复=还原自动读到的车牌，只有保存才写自定义",
-    "本地还没存过云端车牌时，「恢复」会立即向车云重读一次并回填",
-    "车名「恢复」同样改为还原自动识别名"
+    "更新包改交系统安装器：下载完自动弹出安装器，点「安装」，装完自动打开 APP",
+    "修复「提示正在安装但一直不装」",
+    "检查更新并发等待上限降到 3 秒"
   ]
 }
