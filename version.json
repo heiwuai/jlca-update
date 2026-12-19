@@ -1,14 +1,14 @@
 {
   "package": "com.geely.jlca",
-  "versionCode": 7,
-  "versionName": "1.0.7",
-  "url": "https://aka.doubaocdn.com/s/7zzPDY1j4t",
-  "size": 23495111,
+  "versionCode": 8,
+  "versionName": "1.0.8",
+  "url": "https://aka.doubaocdn.com/s/aOgadp6kxt",
+  "size": 23495115,
   "force": false,
   "notes": [
-    "修复「检查更新」误报已是最新（多清单源逐个比对）",
-    "修复点更新可能装到上次残留的旧包",
-    "下载完成与轮询只触发一次安装",
-    "版本日志自动补齐当前版本条目"
+    "修复「检查更新」误报已是最新：多清单源逐个比对，取版本号最高的",
+    "更新清单改用 jsDelivr 不带分支的路径（@main 缓存卡死）",
+    "修复点更新可能装到上次残留旧包，按体积核对",
+    "下载完成与轮询只触发一次安装；版本日志自动补齐当前版本"
   ]
 }
