@@ -1,13 +1,15 @@
 {
   "package": "com.gtcar2.app",
-  "versionCode": 18,
-  "versionName": "1.0.4",
-  "url": "https://car.nisi.cc.cd/apk?v=18",
-  "size": 23543271,
+  "versionCode": 19,
+  "versionName": "1.0.5",
+  "url": "https://car.nisi.cc.cd/apk?v=19",
+  "size": 23724789,
   "force": false,
   "notes": [
-    "概况页三格中间电压改成距下次保养",
-    "蓝牙钥匙方案二合一弹层（控车页 + 设置页）",
-    "强调色跟随主题色"
+    "概况三格：总里程/平均油耗/距下次保养（公里与天数循环）",
+    "刷新按钮挪到右上角",
+    "空调卡：标题+状态+风扇+制冷/制热MAX",
+    "指令按钮圆形胶囊",
+    "蓝牙钥匙首页可用"
   ]
 }
