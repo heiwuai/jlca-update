@@ -1,13 +1,13 @@
 {
   "package": "com.gtcar2.app",
-  "versionCode": 22,
-  "versionName": "1.0.8",
-  "url": "https://car.nisi.cc.cd/apk?v=22",
+  "versionCode": 23,
+  "versionName": "1.0.9",
+  "url": "https://car.nisi.cc.cd/apk?v=23",
   "size": 23546601,
   "force": false,
   "notes": [
-    "首页蓝牙恢复文字入口(无胶囊)",
-    "设置页去掉蓝牙入口",
-    "电压曲线末尾对齐实时电压"
+    "地图页按钮跟主题色、卡片四角圆角",
+    "地图初始缩放拉远",
+    "电压曲线实时刷新修好"
   ]
 }
