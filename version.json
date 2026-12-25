@@ -1,15 +1,14 @@
 {
   "package": "com.gtcar2.app",
-  "versionCode": 20,
-  "versionName": "1.0.6",
-  "url": "https://car.nisi.cc.cd/apk?v=20",
-  "size": 23547021,
+  "versionCode": 21,
+  "versionName": "1.0.7",
+  "url": "https://car.nisi.cc.cd/apk?v=21",
+  "size": 23546773,
   "force": false,
   "notes": [
-    "蓝牙钥匙详细面板（点整行进去）",
-    "概况三格重排，保养格修好",
-    "地图卡整卡铺满",
-    "空调卡显示车内温度",
-    "刷新+时间下移一排，蓝牙胶囊放大"
+    "去掉首页蓝牙胶囊",
+    "无感蓝牙钥匙点开即无感面板",
+    "地图卡加宽、空调温度分行",
+    "电压曲线降高"
   ]
 }
